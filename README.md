@@ -1,4 +1,4 @@
-# 🏢 Multi-Tenant SaaS Platform
+#  Multi-Tenant SaaS Platform
 
 A full-stack **Multi-Tenant SaaS Application** with **strict tenant data isolation** and **role-based access control**.  
 The platform supports **Super Admin**, **Tenant Admin**, and **End Users**, enabling secure project and task management across multiple tenants.
@@ -7,7 +7,7 @@ This project is fully **Dockerized** and production-ready, with automated databa
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React (Vite)
@@ -31,7 +31,7 @@ This project is fully **Dockerized** and production-ready, with automated databa
 
 ---
 
-## ✨ Features
+##  Features
 
 - Multi-tenant architecture using **shared database with tenant isolation**
 - Role-based authentication and authorization (JWT)
@@ -55,7 +55,7 @@ This project is fully **Dockerized** and production-ready, with automated databa
 
 ---
 
-## 🐳 Run Application Using Docker (Recommended)
+##  Run Application Using Docker (Recommended)
 
 Clone the repository:
 bash
@@ -82,7 +82,7 @@ docker-compose up -d --build
 -- Password: User@123
 -- Tenant Subdomain: demo
 
-## 🔐 Security Highlights
+##  Security Highlights
 
 - **Password Hashing:**  
   All user passwords are securely hashed using **bcrypt** before being stored in the database, preventing plain-text password exposure.
